@@ -1,0 +1,8 @@
+*
+!/*.py
+!/README.md
+!/LICENSE
+!/requirements.txt
+!/.gitignore
+!/SKILL.md
+._*
